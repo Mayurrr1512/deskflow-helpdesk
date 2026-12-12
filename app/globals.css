@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Same black-and-white palette as Mayur's portfolio, plus status colours */
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-anton), Impact, 'Arial Narrow', sans-serif;
+  --color-ink: #f2f2f2;
+  --color-soft: #8f8f8f;
+  --color-line: #1f1f1f;
+  --color-alt: #0c0c0c;
+  --color-card: #0f0f0f;
+  --color-bg: #050505;
+  --color-on: #0a0a0a;
+  --color-crit: #f87171;
+  --color-high: #fbbf24;
+  --color-med: #38bdf8;
+  --color-ok: #4ade80;
+}
+
+:root { color-scheme: dark; }
+body { background: var(--color-bg); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; border-radius: 6px; }
+
+@layer components {
+  .btn { @apply inline-flex min-h-10 cursor-pointer items-center justify-center gap-2 rounded-[10px] border border-line bg-card px-4 text-sm font-semibold text-ink transition hover:border-soft disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-pri { @apply border-ink bg-ink text-on hover:border-ink hover:bg-white; }
+  .card { @apply rounded-2xl border border-line bg-card; }
+  .field { @apply min-h-10 w-full rounded-[10px] border border-line bg-alt px-3 text-[15px] text-ink placeholder:text-soft/70 focus:border-soft focus:outline-none; }
+  .label { @apply mb-1.5 block text-[13px] font-semibold text-soft; }
+  .h1 { @apply text-[clamp(26px,3vw,34px)] leading-tight font-bold tracking-tight; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded-md border border-line bg-alt px-2 py-0.5 text-xs font-semibold whitespace-nowrap; }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "deskflow-helpdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IT help desk ticket system with SLA tracking, built with Next.js, Node.js and MongoDB.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node --env-file=.env.local scripts/seed.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "jose": "6.3.1",
+    "mongoose": "9.13.4",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}
